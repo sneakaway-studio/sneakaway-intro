@@ -17,17 +17,17 @@ so the only requirement is Unity's UI.
 In Unity: **Window → Package Manager → + → Install package from git URL…** and paste:
 
 ```
-https://github.com/sneakaway-studio/sneakaway-intro.git#v1.1.0
+https://github.com/sneakaway-studio/sneakaway-intro.git#v1.1.1
 ```
 
-The `#v1.1.0` pins a version, so the project won't change until you choose to update (see
+The `#v1.1.1` pins a version, so the project won't change until you choose to update (see
 [Updating a project](#updating-a-project)). Without it, you get whatever is on `main`
 when you install.
 
 Instead of using Package Manager, you can add the same line to `Packages/manifest.json`:
 
 ```json
-"com.sneakawaystudio.intro": "https://github.com/sneakaway-studio/sneakaway-intro.git#v1.1.0",
+"com.sneakawaystudio.intro": "https://github.com/sneakaway-studio/sneakaway-intro.git#v1.1.1",
 ```
 
 The package then appears in the Project window under **Packages → Sneakaway Studio Intro**.
@@ -154,7 +154,7 @@ you can see each change straight away:
 2. In the game's `Packages/manifest.json`, point the package at the folder instead of GitHub:
 
    ```json
-   "com.sneakawaystudio.intro": "file:../../sneakaway-intro",
+   "com.sneakawaystudio.intro": "file:../../../sneakaway-intro",
    ```
 
    The path is relative to the game's `Packages` folder. Package Manager can do the same: **+ →
